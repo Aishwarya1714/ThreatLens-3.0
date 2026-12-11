@@ -1,0 +1,4 @@
+Django>=5.2,<6
+reportlab>=4,<5
+opencv-python-headless>=4.10,<5
+Pillow>=11,<13
